@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+ENV/
+.envrc
+.idea/
+.vscode/
+.DS_Store
+build/
+dist/
+*.egg-info/
+face_thumbnails/
+cluster_output/
